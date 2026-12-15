@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Box Sizing Comparison</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .comparison {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .box-section h2 {
+            margin-bottom: 15px;
+        }
+
+        .content-box {
+            width: 300px;
+            padding: 20px;
+            border: 5px solid black;
+            box-sizing: content-box;
+            background-color: lightblue;
+        }
+
+        .border-box {
+            width: 300px;
+            padding: 20px;
+            border: 5px solid black;
+            box-sizing: border-box;
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Box Sizing Comparison</h1>
+
+    <div class="comparison">
+
+        <div class="box-section">
+            <h2>Content Box</h2>
+            <div class="content-box">
+                Same Width: 300px
+            </div>
+        </div>
+
+        <div class="box-section">
+            <h2>Border Box</h2>
+            <div class="border-box">
+                Same Width: 300px
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
